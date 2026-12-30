@@ -1,8 +1,18 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="t1k-go: Go client for the detection engine of HiTechCloud vCWAF"></p>
 
 # t1k-go
 
-Go implementation of the T1K protocol for [HiTechCloud vCWAF](https://github.com/hitechcloudvn/HiTechCloud_vCWAF) Web Application Firewall.
+**English** · [Tiếng Việt](README.vi.md)
+
+`t1k-go` lets a Go program ask the [HiTechCloud vCWAF](https://github.com/hitechcloudvn/HiTechCloud_vCWAF) detector whether an HTTP request is an attack. It speaks the T1K protocol over a pool of connections and accepts a standard `*http.Request`. The Traefik plugin for vCWAF is built with it.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/t1k-go-en.pptx), [PDF](docs/presentation/t1k-go-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the package does: Request check; Response check; Connection pool; Heartbeat; Health checks; Useful results"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Handler → Pool → Detect → Answer"></p>
 
 ## Installation
 
@@ -54,3 +64,7 @@ Set a `HealthCheckConfig` to probe detector endpoints over the HTTP or T1K proto
 ## License
 
 See [License](./License).
+
+## Project documents
+
+[License](License) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md)
